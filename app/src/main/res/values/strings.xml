@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="schedule_invalid_period">周期请填写 1–3650，并选择有效的周期单位。</string>
+    <string name="schedule_manual_date">使用手动设置的到期日：%1$s，保存后从该日期重新安排提醒。</string>
+    <string name="schedule_recalculated_date">周期起点 %1$s → 新到期日 %2$s</string>
+</resources>

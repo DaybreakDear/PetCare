@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="@style/AppThemeBase" />
+    <style name="AppThemeBase" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowActionModeOverlay">true</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#ffff7e5f</item>
+        <item name="android:statusBarColor">#fffaf6f1</item>
+        <item name="android:navigationBarColor">#ff2b2622</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+    <style name="Theme_Amber" parent="@style/AppTheme">
+        <item name="android:colorAccent">#ff946b12</item>
+        <item name="android:statusBarColor">#fffcfaf0</item>
+        <item name="android:navigationBarColor">#fffcfaf0</item>
+    </style>
+    <style name="Theme_Blue" parent="@style/AppTheme">
+        <item name="android:colorAccent">#ff286db5</item>
+        <item name="android:statusBarColor">#fff3f7fc</item>
+        <item name="android:navigationBarColor">#fff3f7fc</item>
+    </style>
+    <style name="Theme_Coral" parent="@style/AppTheme">
+        <item name="android:colorAccent">#ffff7e5f</item>
+        <item name="android:statusBarColor">#fffaf6f1</item>
+        <item name="android:navigationBarColor">#fffaf6f1</item>
+    </style>
+    <style name="Theme_Green" parent="@style/AppTheme">
+        <item name="android:colorAccent">#ff28764e</item>
+        <item name="android:statusBarColor">#fff3f8f3</item>
+        <item name="android:navigationBarColor">#fff3f8f3</item>
+    </style>
+    <style name="Theme_Indigo" parent="@style/AppTheme">
+        <item name="android:colorAccent">#ff5458b0</item>
+        <item name="android:statusBarColor">#fff5f5fc</item>
+        <item name="android:navigationBarColor">#fff5f5fc</item>
+    </style>
+    <style name="Theme_Orange" parent="@style/AppTheme">
+        <item name="android:colorAccent">#ffb95c1a</item>
+        <item name="android:statusBarColor">#fffcf7f1</item>
+        <item name="android:navigationBarColor">#fffcf7f1</item>
+    </style>
+    <style name="Theme_Purple" parent="@style/AppTheme">
+        <item name="android:colorAccent">#ff8252ae</item>
+        <item name="android:statusBarColor">#fff8f4fb</item>
+        <item name="android:navigationBarColor">#fff8f4fb</item>
+    </style>
+    <style name="Theme_Rose" parent="@style/AppTheme">
+        <item name="android:colorAccent">#ffc44769</item>
+        <item name="android:statusBarColor">#fffcf5f7</item>
+        <item name="android:navigationBarColor">#fffcf5f7</item>
+    </style>
+    <style name="Theme_Slate" parent="@style/AppTheme">
+        <item name="android:colorAccent">#ff556a7e</item>
+        <item name="android:statusBarColor">#fff4f6f8</item>
+        <item name="android:navigationBarColor">#fff4f6f8</item>
+    </style>
+    <style name="Theme_Teal" parent="@style/AppTheme">
+        <item name="android:colorAccent">#ff187d79</item>
+        <item name="android:statusBarColor">#fff1f8f7</item>
+        <item name="android:navigationBarColor">#fff1f8f7</item>
+    </style>
+</resources>
